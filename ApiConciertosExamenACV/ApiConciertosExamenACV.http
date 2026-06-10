@@ -1,0 +1,6 @@
+@ApiConciertosExamenACV_HostAddress = http://localhost:5236
+
+GET {{ApiConciertosExamenACV_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
